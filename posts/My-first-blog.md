@@ -10,7 +10,7 @@ tags:
 ---
 Here I will write about all of the thing!!!
 
-What a cool blog post.
+What a cool blog post!
 
 This is markdown, so I can **use markdown**.
 
